@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amelia´s</title>
+    <link rel="icon" type="image/png" href="titulo.png">
+
+    <link rel="stylesheet" href="Restaurant.css">
+</head>
+<body>
+    <header>
+       <div><h1 class="title">Amelia´s</h1> <a class="telefono" href="tel:+34600123456">📞 +34 600 123 456</a></div>
+       <nav>
+        <ul class="menu">
+            <li><a href="index.html">Login</a></li>
+            <li><a href="Menu.html">Menu</a></li>
+            <li><a href="About-us.html">About us</a></li>
+            <li><a href="work-us.html">Work with us</a></li>
+        </ul>
+        </nav>
+    </header>
+    <div class="contenedorboton" onclick="showForm()"><button>Book table</button></div>
+
+    <form id="reservationForm" onsubmit="return validateForm(event)">
+        <label for="area">Where would you like to sit?</label>
+        <select id="area" required>
+            <option value="" disabled selected>Choose..</option>
+            <option value="Outside">Outside</option>
+            <option value="Inside">Inside</option>
+        </select>
+        <label for="diners">How many diners?</label>
+        <input id="diners" type="number" min="1" max="20" required>
+        <label for="date">Reservation date</label>
+        <input id="date" type="date" min=""  required>
+        <label for="time">Reservation time</label>
+        <select id="time" required>
+            <option value="" disabled selected>Choose a time...</option>
+            <!-- Lunch: 13:00–16:00 -->
+            <option value="13:00">13:00</option>
+            <option value="13:30">13:30</option>
+            <option value="14:00">14:00</option>
+            <option value="14:30">14:30</option>
+            <option value="15:00">15:00</option>
+            <option value="15:30">15:30</option>
+            <option value="16:00">16:00</option>
+
+            <!-- Dinner: 20:00–23:00 -->
+            <option value="20:00">20:00</option>
+            <option value="20:30">20:30</option>
+            <option value="21:00">21:00</option>
+            <option value="21:30">21:30</option>
+            <option value="22:00">22:00</option>
+            <option value="22:30">22:30</option>
+            <option value="23:00">23:00</option>
+        </select>
+        
+        <button type="submit">Submit Reservation</button>
+        
+        <p id="confirmationMessage">Reservation submitted successfully</p>
+
+    </form>
+
+
+    <div class="container">
+        <img src="plato.png" alt="Best Dish">
+        <div class="texto-imagen">
+        Seared sea bass fillet with golden, crispy skin. On top, a drop of saffron emulsion adds color and a warm aroma.
+        A black olive sphere rests on one side, gently exploding in the mouth, releasing saline intensity. Just before serving,
+        the whole dish is topped with an ethereal lemon scent, which provides freshness and contrast..
+        </div>
+    </div>
+
+    <h2>Leave Your Review</h2>
+  <form id="form-reseña">
+    <label>Email:<br>
+    <input type="email" id="email" required>
+    </label><br><br>
+
+    <label>Your Opinion:<br>
+      <textarea id="opinion" rows="4" required></textarea>
+    </label><br><br>
+
+    <label>Score (1 a 5):<br>
+        <select type="number" id="puntuacion" required>
+            <option disabled selected>Punctuation</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+        </select>
+    </label><br><br>
+
+    <button type="submit">Submit Review</button>
+  </form>
+
+  <h3>Average Score:</h3>
+  <div class="barra-media">
+    <div class="barra-media-fill" id="barra-media-fill"></div>
+  </div>
+  <p id="media-texto">Average: 0</p>
+
+  <h3>Reviews:</h3>
+  <div id="lista-reseñas"></div>
+
+    <footer>
+        <h4>where are we?</h4>
+        
+  <div class="mapa">
+    <div>
+    <address>
+        Estación de Murcia del Carmen<br><br>
+        Plaza de la Industria, s/n<br><br>
+        30002 Murcia<br><br>
+        España
+    </address>
+    </div>
+    <div>
+    <iframe class="miniMapa"
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3162.5745811309395!2d-1.1297529242489314!3d37.9781208019931!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd6382a189e7d9ef%3A0x9915e79d793d9e5c!2sEstaci%C3%B3n%20de%20Murcia%20del%20Carmen!5e0!3m2!1ses!2ses!4v1719313737816!5m2!1ses!2ses"
+      width="100%"
+      height="300"
+      style="border:0; border-radius: 12px;"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+    </div>
+  </div>
+  <p id="copy">
+    &copy; 2025 Amelia´s. All rights reserved.
+  </p>
+    </footer>
+
+    <script src="Restaurante.js"></script>
+</body>
+</html>
